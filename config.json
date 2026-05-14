@@ -1,0 +1,15 @@
+{
+  "default": {
+    "source_key_field": "Id",
+
+    "target_key_field": "Foundation_Connect_Id__c",
+
+    "ignored_fields": [
+      "CreatedDate",
+      "LastModifiedDate",
+      "SystemModstamp",
+      "LastViewedDate",
+      "LastReferencedDate"
+    ]
+  }
+}
