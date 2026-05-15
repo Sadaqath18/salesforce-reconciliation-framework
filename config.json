@@ -1,15 +1,33 @@
 {
-  "default": {
-    "source_key_field": "Id",
+  "default_ignored_fields": [
+    "createdbyid",
+    "createddate",
+    "lastmodifiedbyid",
+    "lastmodifieddate",
+    "systemmodstamp",
+    "lastvieweddate",
+    "lastreferenceddate",
+    "ownerid",
+    "photourl",
+    "isdeleted"
+  ],
+  "objects": [
+    {
+      "object_name": "Request",
 
-    "target_key_field": "Foundation_Connect_Id__c",
+      "source": {
+        "file": "Request.csv",
+        "key_field": "Id"
+      },
 
-    "ignored_fields": [
-      "CreatedDate",
-      "LastModifiedDate",
-      "SystemModstamp",
-      "LastViewedDate",
-      "LastReferencedDate"
-    ]
-  }
+      "target": {
+        "file": "Application.csv",
+        "key_field": "Foundation_Connect_Id__c"
+      },
+
+      "mapping_file": "Request_Mapping.xlsx",
+
+      "ignored_fields": []
+    }
+  ]
 }
